@@ -1,0 +1,635 @@
+Actual,Actual_Label,CLONALG,CLONALG_Label,AIRS,AIRS_Label,CLONALG_Correct,AIRS_Correct
+1,Normal Weight,6,Obesity Type III,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,1,Normal Weight,1,Normal Weight,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,1,Normal Weight,1,Normal Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,1,Normal Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,1,Normal Weight,3,Overweight Level II,False,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,2,Overweight Level I,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+5,Obesity Type II,1,Normal Weight,1,Normal Weight,False,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,5,Obesity Type II,True,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+0,Insufficient Weight,1,Normal Weight,1,Normal Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,5,Obesity Type II,5,Obesity Type II,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,0,Insufficient Weight,1,Normal Weight,False,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,3,Overweight Level II,3,Overweight Level II,False,False
+5,Obesity Type II,4,Obesity Type I,4,Obesity Type I,False,False
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,6,Obesity Type III,2,Overweight Level I,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,3,Overweight Level II,3,Overweight Level II,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,1,Normal Weight,0,Insufficient Weight,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,4,Obesity Type I,4,Obesity Type I,False,False
+2,Overweight Level I,6,Obesity Type III,2,Overweight Level I,False,True
+1,Normal Weight,1,Normal Weight,6,Obesity Type III,True,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,2,Overweight Level I,5,Obesity Type II,False,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,5,Obesity Type II,1,Normal Weight,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,6,Obesity Type III,1,Normal Weight,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,1,Normal Weight,1,Normal Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,3,Overweight Level II,3,Overweight Level II,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,3,Overweight Level II,3,Overweight Level II,False,False
+2,Overweight Level I,3,Overweight Level II,3,Overweight Level II,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+0,Insufficient Weight,1,Normal Weight,0,Insufficient Weight,False,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,1,Normal Weight,1,Normal Weight,False,False
+5,Obesity Type II,5,Obesity Type II,2,Overweight Level I,True,False
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+6,Obesity Type III,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,0,Insufficient Weight,True,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,2,Overweight Level I,3,Overweight Level II,False,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,3,Overweight Level II,2,Overweight Level I,False,False
+0,Insufficient Weight,6,Obesity Type III,6,Obesity Type III,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,6,Obesity Type III,6,Obesity Type III,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,2,Overweight Level I,True,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,6,Obesity Type III,6,Obesity Type III,False,False
+0,Insufficient Weight,1,Normal Weight,1,Normal Weight,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,0,Insufficient Weight,0,Insufficient Weight,False,False
+1,Normal Weight,6,Obesity Type III,0,Insufficient Weight,False,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+2,Overweight Level I,6,Obesity Type III,6,Obesity Type III,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,5,Obesity Type II,5,Obesity Type II,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,1,Normal Weight,True,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,6,Obesity Type III,6,Obesity Type III,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,5,Obesity Type II,5,Obesity Type II,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,2,Overweight Level I,0,Insufficient Weight,False,False
+6,Obesity Type III,1,Normal Weight,1,Normal Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,1,Normal Weight,True,False
+5,Obesity Type II,1,Normal Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+5,Obesity Type II,5,Obesity Type II,2,Overweight Level I,True,False
+6,Obesity Type III,4,Obesity Type I,6,Obesity Type III,False,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,5,Obesity Type II,2,Overweight Level I,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,1,Normal Weight,1,Normal Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+0,Insufficient Weight,5,Obesity Type II,0,Insufficient Weight,False,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,3,Overweight Level II,True,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,1,Normal Weight,1,Normal Weight,False,False
+1,Normal Weight,6,Obesity Type III,6,Obesity Type III,False,False
+0,Insufficient Weight,5,Obesity Type II,5,Obesity Type II,False,False
+3,Overweight Level II,2,Overweight Level I,2,Overweight Level I,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,1,Normal Weight,True,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,0,Insufficient Weight,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,6,Obesity Type III,True,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,3,Overweight Level II,3,Overweight Level II,False,False
+5,Obesity Type II,5,Obesity Type II,0,Insufficient Weight,True,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+1,Normal Weight,1,Normal Weight,6,Obesity Type III,True,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,6,Obesity Type III,2,Overweight Level I,False,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,1,Normal Weight,True,False
+6,Obesity Type III,2,Overweight Level I,5,Obesity Type II,False,False
+5,Obesity Type II,6,Obesity Type III,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,0,Insufficient Weight,True,False
+6,Obesity Type III,0,Insufficient Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,2,Overweight Level I,3,Overweight Level II,False,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,1,Normal Weight,1,Normal Weight,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,5,Obesity Type II,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+0,Insufficient Weight,1,Normal Weight,0,Insufficient Weight,False,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,6,Obesity Type III,2,Overweight Level I,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,5,Obesity Type II,1,Normal Weight,False,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,6,Obesity Type III,True,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,0,Insufficient Weight,True,False
+1,Normal Weight,6,Obesity Type III,2,Overweight Level I,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,5,Obesity Type II,5,Obesity Type II,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+6,Obesity Type III,1,Normal Weight,6,Obesity Type III,False,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,2,Overweight Level I,2,Overweight Level I,False,False
+3,Overweight Level II,6,Obesity Type III,6,Obesity Type III,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,1,Normal Weight,0,Insufficient Weight,False,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,1,Normal Weight,5,Obesity Type II,False,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+2,Overweight Level I,2,Overweight Level I,1,Normal Weight,True,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,5,Obesity Type II,0,Insufficient Weight,True,False
+6,Obesity Type III,5,Obesity Type II,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+5,Obesity Type II,6,Obesity Type III,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,6,Obesity Type III,6,Obesity Type III,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,5,Obesity Type II,5,Obesity Type II,False,False
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+6,Obesity Type III,5,Obesity Type II,0,Insufficient Weight,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,1,Normal Weight,True,False
+5,Obesity Type II,5,Obesity Type II,2,Overweight Level I,True,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,2,Overweight Level I,True,False
+6,Obesity Type III,6,Obesity Type III,2,Overweight Level I,True,False
+1,Normal Weight,2,Overweight Level I,2,Overweight Level I,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+6,Obesity Type III,3,Overweight Level II,3,Overweight Level II,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,5,Obesity Type II,0,Insufficient Weight,False,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,2,Overweight Level I,True,False
+0,Insufficient Weight,5,Obesity Type II,0,Insufficient Weight,False,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,6,Obesity Type III,0,Insufficient Weight,False,False
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,1,Normal Weight,1,Normal Weight,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,3,Overweight Level II,True,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,5,Obesity Type II,5,Obesity Type II,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+5,Obesity Type II,1,Normal Weight,1,Normal Weight,False,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+0,Insufficient Weight,1,Normal Weight,0,Insufficient Weight,False,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+1,Normal Weight,2,Overweight Level I,1,Normal Weight,False,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,5,Obesity Type II,5,Obesity Type II,False,False
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,0,Insufficient Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+6,Obesity Type III,5,Obesity Type II,5,Obesity Type II,False,False
+5,Obesity Type II,2,Overweight Level I,2,Overweight Level I,False,False
+3,Overweight Level II,6,Obesity Type III,6,Obesity Type III,False,False
+5,Obesity Type II,5,Obesity Type II,0,Insufficient Weight,True,False
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+5,Obesity Type II,5,Obesity Type II,5,Obesity Type II,True,True
+1,Normal Weight,5,Obesity Type II,1,Normal Weight,False,True
+0,Insufficient Weight,0,Insufficient Weight,1,Normal Weight,True,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+0,Insufficient Weight,0,Insufficient Weight,0,Insufficient Weight,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+5,Obesity Type II,6,Obesity Type III,6,Obesity Type III,False,False
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+6,Obesity Type III,5,Obesity Type II,1,Normal Weight,False,False
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+2,Overweight Level I,5,Obesity Type II,5,Obesity Type II,False,False
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,1,Normal Weight,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+6,Obesity Type III,6,Obesity Type III,6,Obesity Type III,True,True
+1,Normal Weight,0,Insufficient Weight,0,Insufficient Weight,False,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+4,Obesity Type I,4,Obesity Type I,4,Obesity Type I,True,True
+1,Normal Weight,1,Normal Weight,0,Insufficient Weight,True,False
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+2,Overweight Level I,2,Overweight Level I,2,Overweight Level I,True,True
+3,Overweight Level II,3,Overweight Level II,3,Overweight Level II,True,True
+1,Normal Weight,4,Obesity Type I,4,Obesity Type I,False,False
