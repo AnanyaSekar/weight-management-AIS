@@ -54,7 +54,7 @@ This project implements and compares two distinct AIS approaches:
  
 ### Class Distribution
  
-![Class Distribution](https://raw.githubusercontent.com/AnanyaSekar/weight-management-AIS/main/class_distribution.png)
+![Class Distribution](https://raw.githubusercontent.com/AnanyaSekar/weight-management-AIS/main/class_distribution%20(1).png)
  
 ---
  
@@ -83,7 +83,7 @@ This project implements and compares two distinct AIS approaches:
  
 ## 📈 Results Visualization
  
-![Results](https://raw.githubusercontent.com/AnanyaSekar/weight-management-AIS/main/results_visualization.png)
+![Results](https://raw.githubusercontent.com/AnanyaSekar/weight-management-AIS/main/results_visualization%20(1).png)
  
 ---
  
@@ -106,12 +106,12 @@ This project implements and compares two distinct AIS approaches:
 ```
 weight-management-AIS/
 │
-├── main.py                   # Complete CLONALG + AIRS implementation
-├── obesity_dataset.csv       # Kaggle dataset (2111 samples)
-├── results.csv               # Detailed prediction results
-├── results_visualization.png # Accuracy + confusion matrix charts
-├── class_distribution.png    # Dataset class balance chart
-└── README.md                 # Project documentation
+├── main.py                        # Complete CLONALG + AIRS implementation
+├── obesity_dataset.csv            # Kaggle dataset (2111 samples)
+├── results.csv                    # Detailed prediction results
+├── results_visualization (1).png  # Accuracy + confusion matrix charts
+├── class_distribution (1).png     # Dataset class balance chart
+└── README.md                      # Project documentation
 ```
  
 ---
